@@ -1,0 +1,16 @@
+{
+  "produtos": [
+    {"id": "P0000001", "nome": "Vaso de Crochê", "categoria": "Crochê", "preco_custo": 12.00, "preco_venda": 35.00, "estoque": 10, "descricao": "Vaso decorativo em crochê colorido"},
+    {"id": "P0000002", "nome": "Porta-Retratos Macramê", "categoria": "Macramê", "preco_custo": 8.50, "preco_venda": 28.00, "estoque": 4, "descricao": "Porta-retrato em macramê artesanal"},
+    {"id": "P0000003", "nome": "Toalha Bordada", "categoria": "Bordado", "preco_custo": 15.00, "preco_venda": 55.00, "estoque": 7, "descricao": "Toalha de mesa bordada a mão"}
+  ],
+  "vendas": [
+    {"id": "V0000001", "produto_id": "P0000001", "produto_nome": "Vaso de Crochê", "cliente": "Maria Silva", "quantidade": 2, "preco_unit": 35.00, "total": 70.00, "pagamento": "Pix", "data": "2025-01-10"},
+    {"id": "V0000002", "produto_id": "P0000003", "produto_nome": "Toalha Bordada", "cliente": "João Souza", "quantidade": 1, "preco_unit": 55.00, "total": 55.00, "pagamento": "Dinheiro", "data": "2025-01-12"}
+  ],
+  "insumos": [
+    {"id": "I0000001", "nome": "Fio de Algodão 500g", "unidade": "rolo", "quantidade": 15, "custo_unit": 18.00, "fornecedor": "Artesanatos Ltda"},
+    {"id": "I0000002", "nome": "Corda Macramê 3mm", "unidade": "metros", "quantidade": 3, "custo_unit": 2.50, "fornecedor": "Fios & Cia"},
+    {"id": "I0000003", "nome": "Linha de Bordado", "unidade": "unid", "quantidade": 30, "custo_unit": 3.50, "fornecedor": "Casa do Bordado"}
+  ]
+}
